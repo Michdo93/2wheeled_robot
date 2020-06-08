@@ -1,7 +1,7 @@
 <robot name="2wheeled" xmlns:xacro="https://www.ros.org/wiki/xacro" >
 
-  <xacro:include filename="$(find 2wheeled_description)/urdf/materials.xacro" />
-  <xacro:include filename="$(find 2wheeled_description)/urdf/2wheeled.gazebo" />
+  <xacro:include filename="$(find two_wheeled_description)/urdf/materials.xacro" />
+  <xacro:include filename="$(find two_wheeled_description)/urdf/2wheeled.gazebo" />
 
   <link name="link_chassis">
     <!-- pose and inertial -->
