@@ -14,7 +14,7 @@
         <arg name="verbose" value="true" />
     </include>
 
-    <include file="$(find 2wheeled_description)/launch/spawn.launch">
+    <include file="$(find two_wheeled_description)/launch/spawn.launch">
 
     </include>
 </launch>

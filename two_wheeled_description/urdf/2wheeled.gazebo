@@ -45,7 +45,7 @@
   </gazebo>
 
   <!-- differential drive -->
-  <gazebo>
+  <!--<gazebo>
     <plugin filename="libgazebo_ros_diff_drive.so" name="differential_drive_controller">
       <alwaysOn>true</alwaysOn>
       <updateRate>20</updateRate>
@@ -59,7 +59,7 @@
       <odometryFrame>odom</odometryFrame>
       <robotBaseFrame>link_chassis</robotBaseFrame>
     </plugin>
-  </gazebo>
+  </gazebo>-->
 
   <!--<gazebo reference="sensor_laser">
     <sensor type="ray" name="head_hokuyo_sensor">
