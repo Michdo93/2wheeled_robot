@@ -3,7 +3,7 @@
 <robot>
 
   <!-- properties (constants) -->
-  <property name="ns" value="" />
+  <xacro:property name="ns" value="" />
 
   <!-- ros_control plugin -->
   <gazebo>
