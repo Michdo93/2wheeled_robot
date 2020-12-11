@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 
-<robot>
+<robot xmlns:xacro="https://www.ros.org/wiki/xacro">
 
   <!-- properties (constants) -->
   <xacro:property name="ns" value="" />
